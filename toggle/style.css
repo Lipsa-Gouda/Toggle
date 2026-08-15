@@ -1,0 +1,21 @@
+.dark
+{
+    background: #000;
+    color: wheat;
+}
+.light
+{
+    background-color: wheat;
+    color: #000;
+}
+#mode
+{
+  width: 200px;
+  height: 50px;
+  border-radius: 3px;
+}
+#mode:hover{
+    background-color: blueviolet;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
